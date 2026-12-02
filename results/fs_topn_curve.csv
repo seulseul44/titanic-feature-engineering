@@ -1,0 +1,15 @@
+N,모델,CV Acc
+3,LogisticRegression,0.6826
+3,RandomForest,0.7092
+5,LogisticRegression,0.7837
+5,RandomForest,0.795
+8,LogisticRegression,0.8048
+8,RandomForest,0.823
+10,LogisticRegression,0.8146
+10,RandomForest,0.816
+12,LogisticRegression,0.8118
+12,RandomForest,0.8203
+15,LogisticRegression,0.823
+15,RandomForest,0.809
+24,LogisticRegression,0.8202
+24,RandomForest,0.8175

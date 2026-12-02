@@ -1,0 +1,13 @@
+실험,결측치,인코딩,스케일링,FS,모델,Train Acc,CV Acc,CV Std,Accuracy,Precision,Recall,F1,ROC-AUC
+Base,없음,없음,없음,X,LogisticRegression,0.698,0.6952,0.0143,0.648,0.5625,0.3913,0.4615,0.6742
+Base,없음,없음,없음,X,RandomForest,0.8511,0.7247,0.026,0.5922,0.4714,0.4783,0.4748,0.647
+Base,없음,없음,없음,X,GradientBoosting(HistGB),0.8272,0.7261,0.0124,0.6648,0.5763,0.4928,0.5312,0.6501
+Exp-1,Mean,One-Hot,Standard,X,LogisticRegression,0.8357,0.8188,0.034,0.8268,0.7969,0.7391,0.7669,0.8723
+Exp-1,Mean,One-Hot,Standard,X,RandomForest,0.9874,0.8175,0.0261,0.8045,0.75,0.7391,0.7445,0.8353
+Exp-1,Mean,One-Hot,Standard,X,GradientBoosting(HistGB),0.9705,0.8216,0.0121,0.7877,0.7246,0.7246,0.7246,0.8317
+Exp-2,Median,Label,MinMax,O,LogisticRegression,0.802,0.7964,0.0252,0.8101,0.7778,0.7101,0.7424,0.849
+Exp-2,Median,Label,MinMax,O,RandomForest,0.9874,0.816,0.0134,0.8101,0.7612,0.7391,0.75,0.8445
+Exp-2,Median,Label,MinMax,O,GradientBoosting(HistGB),0.9621,0.8146,0.0253,0.838,0.7857,0.7971,0.7914,0.8501
+Exp-3,Most Frequent,One-Hot,Robust,O,LogisticRegression,0.816,0.8146,0.0312,0.7989,0.7705,0.6812,0.7231,0.8538
+Exp-3,Most Frequent,One-Hot,Robust,O,RandomForest,0.9874,0.8189,0.0171,0.8156,0.7571,0.7681,0.7626,0.8451
+Exp-3,Most Frequent,One-Hot,Robust,O,GradientBoosting(HistGB),0.9621,0.8273,0.0236,0.8101,0.7465,0.7681,0.7571,0.8269
