@@ -1,14 +1,6 @@
-"""
-Titanic 생존 예측 - 특성 공학(Feature Engineering) 파이프라인 비교 실험
-=====================================================================
-STEP 01 데이터 준비 → STEP 02 EDA → STEP 03 특성 공학 비교 → STEP 04 변수 선택
-→ STEP 05 모델 학습/평가 → 실험 비교표(Base, Exp-1~3) → 가산점(Pipeline, GridSearchCV,
-Feature Importance 시각화 고도화, (설치 시) XGBoost/LightGBM/SHAP)
-
-실행:  python titanic_fe_pipeline.py
-입력:  data/titanic.csv
-출력:  figures/*.png, results/*.csv
-"""
+# Titanic 생존 예측 - 특성 공학 비교 실험
+# 실행: python titanic_fe_pipeline.py  (data/titanic.csv 필요)
+# 결과: figures/ (그래프), results/ (결과 csv)
 import os
 import warnings
 
@@ -37,7 +29,7 @@ warnings.filterwarnings("ignore")
 SEED = 42
 np.random.seed(SEED)
 
-# 한글 폰트 (Windows: 맑은 고딕, Mac: AppleGothic, Linux: Noto Sans CJK)
+# 한글 폰트
 plt.rcParams["font.family"] = ["Malgun Gothic", "AppleGothic", "Noto Sans CJK KR", "DejaVu Sans"]
 plt.rcParams["axes.unicode_minus"] = False
 sns.set_theme(style="whitegrid", font=plt.rcParams["font.family"][0])
